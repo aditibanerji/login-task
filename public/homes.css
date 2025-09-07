@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.second-container{
+    display: flex;
+    flex-direction: column;
+   
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 5vh 20vw;
+}
+
+.heading{
+
+   
+    padding: 10vh 20vw;
+     font-family: "Raleway", sans-serif;
+
+}
+
+.login-card{
+   
+    max-width: 20vw;
+    padding: 5vh 12vw;
+     font-family: "Noto Sans", sans-serif;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1em;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.card-img{
+    max-width: 10vw;
+    height: auto;
+}
+
+.card-desc{
+    text-align: center;
+    margin-top: 3vh;
+     font-family: "Raleway", sans-serif;
+     display: flex;
+     flex-direction: column;
+     gap: 1em;
+}
+
+.card-button{
+    display: flex;
+    justify-content: center;
+}
+
+.card-button button{
+    padding: 2.5vh 5vw;
+    border: none;
+    border-radius: 1em;
+    background-color:  rgb(98, 43, 226);
+    color: white;
+    font-size: 0.8em;
+    cursor: pointer;
+     font-family: "Raleway", sans-serif;
+     font-weight: 700;
+}
+.card-button button:hover{
+    background-color: rgb(120, 66, 255);
+    transition: 0.3s;
+}
+
+@media (max-width: 910px) {
+    .second-container{
+        padding: 5vh 5vw;
+    }
+    .heading{
+        padding: 5vh 5vw;
+        font-size: 1.5em;
+    }
+    .login-card{
+        max-width: 40vw;
+        padding: 10vh 7vw;
+    }
+    .card-img{
+        max-width: 30vw;
+    }
+    .card-desc{
+        font-size: 0.9em;
+    }
+    .card-button button{
+        padding: 2vh 10vw;
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 560px) {
+    .second-container{
+        padding: 5vh 2vw;
+    }
+    .heading{
+        padding: 5vh 2vw;
+        font-size: 1.2em;
+    }
+    .login-card{
+        max-width: 80vw;
+        padding: 10vh 5vw;
+    }
+    .card-img{
+        max-width: 50vw;
+    }
+    .card-desc{
+        font-size: 0.8em;
+    }
+    .card-button button{
+        padding: 2vh 15vw;
+        font-size: 1em;
+    }
+}

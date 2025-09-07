@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+VN:wght@100..400&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <title>Login State</title>
+</head>
+<body>
+      
+     <div class="container">
+         
+        <div class="left-container">
+            <img src="/assets/Illustration.jpg" alt="Illustration" id="Illustration">    
+
+        </div>
+
+        <div class="right-container">
+            
+            <div class="form-header">
+             
+                <h2>Welcome to</h2>
+                <h1>Unstop</h1>
+
+                <div class="buttons">
+                    <button class="btn"> <span><img src="/assets/Frame 1116607310.jpg"></span> <b>Login with Google</b></button>
+                    <button class="btn"> <span><img src="/assets/Vector.jpg"></span> <b>Login with Facebook</b></button>
+                </div>
+
+                <div class="divider">
+                    <hr class="line">
+                    <span style="font-weight: lighter;">OR</span>
+                    <hr class="line">
+                </div>
+                 
+            </div>
+
+            <div class="form-footer" style="margin-top: 0.8em;">
+
+                <form id="loginForm">
+
+                     <div class="display-group">
+                        <span class="display-icon"><img src="/assets/account_circle.jpg" alt="user"></span>
+                        <div class="display-labels">
+                             <label for="user">User name</label>  
+                             <input type="text" id="user" name="user" placeholder="username" required>
+                        </div>
+                     </div>
+
+                     <div class="display-group">
+                        <span class="display-icon"><img src="/assets/mail.jpg" alt="user"></span>
+                        <div class="display-labels">
+                             <label for="email">Email</label>  
+                             <input type="email" id="email" name="email" placeholder="username@gmail.com" required>
+                        </div>
+                     </div>
+
+                     <div class="display-group">
+                        <span class="display-icon"><img src="/assets/key.jpg" alt="user"></span>
+                        <div class="display-labels">
+                             <label for="pw">Password</label>  
+                             <input type="password" id="pw" name="pw" placeholder="••••••••" required>
+                        </div>
+                        <button class="display-icon-right" onclick=togglePassword()><img src="/assets/visibility.jpg" alt="user"></button>
+                     </div>
+
+
+                     <div class="siders">
+                        <div style="display: flex; align-items: center; gap: 5px;">
+                            <input type="checkbox" id="remember" name="remember" >
+                            <label for="remember"> Remember me</label>
+                        </div>
+                        <div>
+                            <a href="#" style="text-decoration: none; color: #3A57E8; font-weight: 500;">Forgot Password?</a>
+                        </div>
+                     </div>
+
+
+
+                        <div class="submit-btn">
+                              <button type="submit" class="btn">Login</button>
+                        </div>
+                        
+                        <div class="footer-text">
+                            <span>Don't have an account? </span>
+                            <a href="#" style="text-decoration: none; color: #3A57E8; font-weight: 500;">Register</a>
+                        </div>
+
+
+                     
+                </form>
+
+            </div>
+
+        </div>
+
+     </div>
+
+     <script>
+   function togglePassword() {
+  const pwdInput = document.getElementById("pw");
+  const toggleIcon = document.querySelector(".display-icon-right");
+  const typedValue = pwdInput.value;
+
+    if (pwdInput.type === "password") {
+        pwdInput.type = "text";
+        pwdInput.value = typedValue; // Retain the typed value    
+       
+    } else {
+        pwdInput.type = "password";
+        toggleIcon.innerHTML = '<img src="./assets/visibility.jpg" alt="show">';
+    }
+}
+</script>
+
+<script src="/script.js" defer></script>
+       
+</body>
+
+
+</html>

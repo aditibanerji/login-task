@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <script>
+  // Check authentication immediately before showing page
+  if (!localStorage.getItem("authToken")) {
+    window.location.replace("/auth/login");
+  }
+</script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/homes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+VN:wght@100..400&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+
+    <title>Logged In State</title>           
+</head>
+<body>
+
+    <div class="second-container">
+        <div class="heading">
+                <h2 style="font-weight: 100;">Welcome to</h2>
+                <h1 style="display:flex; justify-self: center;color: rgb(98, 43, 226);font-weight: 900;">Unstop</h1>
+        </div>
+
+        <div class="login-card">
+
+             <div class="card-img">
+                <img src="./assets/Frame 1116607307.jpg" alt="user" id="user-img">
+             </div>
+
+             <div class="card-desc">
+                <h2 style="color: rgb(98, 43, 226);">Michael Dam</h2>
+                <p>example@gmail.com</p>
+                <p style="text-align: center;position: relative; top: -10px;">Female</p>
+             </div>
+
+               <div class="card-button">
+                <button class="logout-btn" id="logoutBtn">Logout</button>
+                </div>
+
+
+        </div>
+        
+    </div>
+      <script src="/script.js" defer></script>
+      
+</body>
+</html>
